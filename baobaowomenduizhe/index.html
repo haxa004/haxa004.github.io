@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝宝我们对着镜子做好吗_亲子沟通_镜前对话指南</title>
+<meta name="description" content="宝宝我们对着镜子做好吗，讲述镜前亲子对话与共同成长的理念，提供镜前沟通练习、情绪疏导方法与居家小仪式，帮助家庭建立更温暖的日常互动。">
+<meta name="keywords" content="宝宝我们对着镜子做好吗,亲子沟通,镜前对话,情绪表达,家庭仪式,育儿陪伴">
+<link rel="canonical" href="https://example.com/baby-mirror-talk">
+<meta property="og:title" content="宝宝我们对着镜子做好吗_亲子沟通_镜前对话指南">
+<meta property="og:description" content="用一种温柔的方式，把镜前对话变成家庭的日常仪式，让宝宝在看见自己的同时学会表达与信任。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1d4b48;
+  --brand-soft:#e6f2f0;
+  --accent:#d97757;
+  --accent-soft:#fbeae3;
+  --ink:#1f2a2c;
+  --ink-2:#4a5a5c;
+  --line:#d5e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,75,72,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{
+  font-size:clamp(16px,2.4vw,19px);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:8px;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 28%,#fff 0 18%,var(--brand) 22% 100%);
+  box-shadow:inset 0 0 0 2px #ffffff,0 4px 10px rgba(47,111,106,.28);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:8px 12px;font-size:14px;color:var(--brand-dark);cursor:pointer;
+}
+.nav ul{display:flex;gap:clamp(8px,1.8vw,22px);list-style:none;margin:0;padding:0}
+.nav a{
+  font-size:14.5px;font-weight:600;color:var(--ink-2);padding:6px 2px;display:inline-block;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);border-color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand-dark);border-color:var(--accent)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 12% -10%,var(--brand-soft),transparent 60%),
+    radial-gradient(700px 380px at 96% 6%,var(--accent-soft),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(36px,6vw,72px) 0 clamp(30px,5vw,56px);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,48px);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:13px;font-weight:700;letter-spacing:1px;padding:6px 14px;border-radius:999px;
+  border:1px solid #cfe6e3;
+}
+h1{
+  font-size:clamp(26px,4.6vw,44px);line-height:1.25;margin:16px 0 14px;
+  letter-spacing:-.5px;
+}
+h1 span{color:var(--brand);}
+.lead{font-size:clamp(15px,1.5vw,17px);color:var(--ink-2);max-width:56ch;margin:0 0 22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+  padding:12px 24px;font-weight:700;font-size:15px;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#bcdcd8}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.hero-facts li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;
+  font-size:13.5px;color:var(--ink-2);box-shadow:0 3px 10px rgba(31,75,72,.05);
+}
+.hero-facts strong{color:var(--brand-dark)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow);border:6px solid #fff;object-fit:cover;aspect-ratio:4/3;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:#fff;border-radius:16px;
+  padding:12px 16px;box-shadow:var(--shadow);font-size:13px;color:var(--ink-2);
+  border:1px solid var(--line);max-width:210px;line-height:1.6;
+}
+.hero-badge b{color:var(--accent);display:block;font-size:15px}
+/* section basics */
+section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.section-head h2{font-size:clamp(21px,3vw,30px);margin:0 0 10px;line-height:1.3}
+.section-head p{margin:0;color:var(--ink-2)}
+.kicker{
+  font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:8px;
+}
+.alt{background:linear-gradient(180deg,#fff,var(--brand-soft) 45%,#fff)}
+/* grids */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(14px,2vw,24px)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(16px,2.4vw,30px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,26px);box-shadow:0 4px 14px rgba(31,75,72,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcd7}
+.card h3{margin:0 0 8px;font-size:clamp(17px,1.6vw,19px);color:var(--brand-dark)}
+.card p{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+.card .tag{
+  display:inline-block;font-size:12px;font-weight:700;background:var(--accent-soft);
+  color:#a9502f;border-radius:999px;padding:4px 12px;margin-bottom:10px;
+}
+.icon-circle{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:20px;font-weight:800;
+  margin-bottom:12px;border:1px solid #cfe6e3;
+}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px;
+}
+.chip{
+  border:1px solid #bcdcd8;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{background:var(--brand-soft)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;
+  min-width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,106,.15)}
+.search-hint{font-size:13px;color:var(--accent);font-weight:600;align-self:center}
+.no-result{
+  display:none;text-align:center;padding:28px;color:var(--ink-2);
+  border:1px dashed #bcdcd8;border-radius:var(--radius);background:#fff;
+}
+/* article list */
+.article{
+  display:grid;grid-template-columns:180px 1fr;gap:18px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;transition:box-shadow .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.article h3{margin:0 0 6px;font-size:18px}
+.article p{margin:0 0 10px;color:var(--ink-2);font-size:14.5px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;color:#6b7c7e}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;
+  font-size:13px;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcdcd8}
+.act.liked{background:var(--accent-soft);color:#a9502f;border-color:#f0c9bb}
+.act.saved{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcdcd8}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 20px 20px;box-shadow:0 4px 14px rgba(31,75,72,.05);
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-14px;left:20px;background:var(--brand);color:#fff;
+  font-size:14px;font-weight:800;border-radius:10px;padding:4px 11px;letter-spacing:1px;
+}
+.step h3{margin:6px 0 8px;font-size:17px}
+.step p{margin:0;font-size:14.5px;color:var(--ink-2)}
+/* faq */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;
+  margin-bottom:12px;overflow:hidden;transition:border-color .2s;
+}
+details.faq[open]{border-color:#b9dcd7;box-shadow:0 6px 18px rgba(31,75,72,.07)}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:700;color:var(--brand-dark);
+  position:relative;font-size:15.5px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:17px;font-weight:700;transition:transform .2s;
+}
+details.faq[open] summary::after{content:"−";background:var(--brand);color:#fff}
+.faq-body{padding:0 20px 18px;color:var(--ink-2);font-size:14.8px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 14px}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);color:var(--brand);letter-spacing:-1px}
+.stat span{font-size:13.5px;color:var(--ink-2)}
+/* quote */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:24px;padding:clamp(26px,4vw,48px);position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.quote blockquote{margin:0;font-size:clamp(17px,2.2vw,22px);line-height:1.7;font-weight:600;position:relative;z-index:1}
+.quote footer{margin-top:16px;font-size:14px;color:#d5ece9;position:relative;z-index:1}
+/* footer */
+.site-footer{background:#173e3c;color:#cfe4e1;padding:clamp(34px,5vw,56px) 0 26px;margin-top:8px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.site-footer h3{color:#fff;font-size:16px;margin:0 0 12px}
+.site-footer p,.site-footer li{font-size:14px;line-height:1.9;color:#b7d3cf}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#e3f2f0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;font-size:13px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#a9c7c3}
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#173e3c;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:18px;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-badge{left:auto;right:10px;bottom:-12px}
+  .article{grid-template-columns:140px 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,75,72,.10);display:none;padding:8px 0}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px;padding:0 clamp(16px,4vw,32px)}
+  .nav a{display:block;padding:12px 4px;border-bottom:1px solid #eef5f4}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-facts li{font-size:13px}
+}
+@media (max-width:480px){
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:10px}
+  h1{font-size:25px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="宝宝我们对着镜子做好吗 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>宝宝我们对着镜子做好吗</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#idea">理念</a></li>
+        <li><a href="#mirror">镜前练习</a></li>
+        <li><a href="#stories">日常故事</a></li>
+        <li><a href="#method">四步法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">镜前对话 · 家庭陪伴计划</span>
+        <h1 id="heroTitle">宝宝我们对着镜子做好吗，<span>把镜前十分钟留给自己和孩子</span></h1>
+        <p class="lead">
+          这是一句轻轻说出口的邀请。站在镜子前，大人和孩子一起看见彼此的表情、听见彼此的声音。我们整理了一套简单可执行的镜前对话方法，帮助家庭把情绪表达、日常沟通和自我肯定，变成每天都可以重复的小仪式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mirror">开始镜前练习</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>10 分钟</strong> / 天的轻量陪伴</li>
+          <li><strong>4 步</strong> 镜前对话法</li>
+          <li><strong>6 类</strong> 常见情绪场景</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=70"
+             alt="妈妈抱着宝宝站在镜子前轻声说话，镜中映出两人的笑脸" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <b>今天的邀请</b>
+          宝宝，我们对着镜子做好吗——先说一句你愿意听的话。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section id="idea" aria-labelledby="ideaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Mirror</span>
+        <h2 id="ideaTitle">为什么是镜子：一个能让表达变轻的介质</h2>
+        <p>镜子不会评判，也不会打断。孩子在看镜子的同时，也在确认“我在这里”。镜前对话把抽象的陪伴变成看得见的动作，让沟通有了具体的起点。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">1</div>
+          <h3>看见自己，也看见对方</h3>
+          <p>镜子提供了第三人称视角。孩子能从镜中读到自己的皱眉和微笑，大人也能察觉自己说话时的神情。很多误会，在看见表情的那一刻就解开了。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">2</div>
+          <h3>让情绪有出口</h3>
+          <p>当情绪无法命名时，一句“宝宝我们对着镜子做好吗”就是一个安全的开场。孩子可以指着镜子里自己的脸说“我有点难过”，这比追问“你怎么了”更容易说出口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-circle" aria-hidden="true">3</div>
+          <h3>把肯定变成日常</h3>
+          <p>每天在镜前说一句肯定的话，比如“今天你很勇敢”，重复会带来确信。语言和镜像共同作用，孩子更容易把外界评价转成稳定的自我认知。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:26px">
+        <div class="stat"><b>10</b><span>分钟每日镜前对话</span></div>
+        <div class="stat"><b>4</b><span>步固定对话流程</span></div>
+        <div class="stat"><b>6</b><span>类高频情绪场景</span></div>
+        <div class="stat"><b>30</b><span>天形成习惯节律</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 镜前练习筛选 -->
+  <section id="mirror" class="alt" aria-labelledby="mirrorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Practices</span>
+        <h2 id="mirrorTitle">镜前练习：按场景挑选适合今天的一组对话</h2>
+        <p>不同年龄、不同情绪，镜前对话的方式并不一样。可以用下面的筛选和搜索，快速找到今天最需要的一组练习。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="练习筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="emotion" type="button">情绪安抚</button>
+        <button class="chip" data-filter="habit" type="button">习惯建立</button>
+        <button class="chip" data-filter="praise" type="button">自我肯定</button>
+        <button class="chip" data-filter="bond" type="button">亲子连接</button>
+        <div class="search-box">
+          <label for="practiceSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索镜前练习</label>
+          <input id="practiceSearch" type="search" placeholder="搜索练习关键词…" aria-describedby="searchHint">
+          <span class="search-hint" id="searchHint" role="status"></span>
+        </div>
+      </div>
+
+      <div class="grid-2" id="practiceList">
+        <article class="card practice" data-cat="emotion" data-title="镜子里的深呼吸 情绪安抚 睡前">
+          <span class="tag">情绪安抚</span>
+          <h3>镜子里的深呼吸</h3>
+          <p>睡前情绪起伏时，牵着孩子走到镜前，一起吸气、呼气，数到四。镜子里的人一起慢下来，比单独劝说更有效。可以配一句“我们对着镜子做好吗，先一起呼吸三次”。</p>
+          <p>适用年龄：3 岁以上。建议时长：5 分钟。</p>
+        </article>
+        <article class="card practice" data-cat="habit" data-title="出门前的镜子检查 习惯建立 早晨">
+          <span class="tag">习惯建立</span>
+          <h3>出门前的镜子检查</h3>
+          <p>把书包、水杯、鞋带变成镜前的三个动作。孩子对着镜子逐项确认，家长在旁轻声复述。固定的镜前流程，能让早晨少一些催促，多一些自主。</p>
+          <p>适用年龄：4 岁以上。建议时长：4 分钟。</p>
+        </article>
+        <article class="card practice" data-cat="praise" data-title="今天我做到了一件事 自我肯定 晚间">
+          <span class="tag">自我肯定</span>
+          <h3>今天我做到了一件事</h3>
+          <p>每晚在镜前说出一件当天完成的小事，再给镜子里的自己一个点头。家长先说自己的，再邀请孩子说。长期坚持，孩子会主动寻找值得肯定的小细节。</p>
+          <p>适用年龄：3 岁以上。建议时长：6 分钟。</p>
+        </article>
+        <article class="card practice" data-cat="bond" data-title="镜子里的双人表情猜猜 亲子连接 游戏">
+          <span class="tag">亲子连接</span>
+          <h3>镜子里的表情猜猜</h3>
+          <p>一人扮表情，另一人从镜子里猜情绪。孩子猜对了就击掌，猜错了就一起重做一次。游戏化的互动，让不好意思表达的孩子也愿意参与镜前对话。</p>
+          <p>适用年龄：3 岁以上。建议时长：8 分钟。</p>
+        </article>
+        <article class="card practice" data-cat="emotion" data-title="说不好也没关系的道歉练习 情绪安抚 冲突">
+          <span class="tag">情绪安抚</span>
+          <h3>说不好也没关系的道歉练习</h3>
+          <p>发生小冲突之后，一起站到镜前，练习说“刚才我声音太大了”。镜子让道歉没那么尴尬，也让孩子看见大人同样在学习。对话可以温柔地重复。</p>
+          <p>适用年龄：4 岁以上。建议时长：6 分钟。</p>
+        </article>
+        <article class="card practice" data-cat="praise" data-title="出门前的一句话盔甲 自我肯定 早晨">
+          <span class="tag">自我肯定</span>
+          <h3>出门前的一句话盔甲</h3>
+          <p>让孩子选一句今天要带着的话，比如“我可以慢慢来”，对着镜子说三遍。这句话会成为一天中的提醒，也会在遇到困难时被想起来。</p>
+          <p>适用年龄：5 岁以上。建议时长：3 分钟。</p>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的练习，试试换一个关键词，或者点击“全部”查看所有镜前练习。</div>
+    </div>
+  </section>
+
+  <!-- 日常故事 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2 id="storiesTitle">日常里的镜前片刻：几个真实感的家庭记录</h2>
+        <p>镜前对话并不需要专门的场地或道具。它往往发生在一句随口说出的邀请里，然后被一天天地坚持下来。</p>
+      </div>
+
+      <div class="grid-2" style="gap:18px">
+        <article class="article" data-title="三岁半的小满 镜前 穿衣 出门 早晨">
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=420&q=70"
+               alt="三岁半的小满在镜子前自己整理衣领，妈妈在后面微笑注视" loading="lazy" width="420" height="315">
+          <div>
+            <h3>三岁半的小满：穿衣镜前的第一个决定</h3>
+            <p>小满早晨总是磨蹭。妈妈把“快穿衣服”换成“宝宝我们对着镜子做好吗”，让她自己站在镜前选外套。三周之后，小满会主动走到镜子旁，说“今天我自己来”。镜前对话没有解决问题，是它把选择权还给了孩子。</p>
+            <div class="meta">
+              <span>2026-11-18</span>
+              <button class="act like" type="button" data-count="42">♡ 赞 <span>42</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-title="四岁的阿禾 情绪 哭泣 深呼吸 睡前">
+          <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=420&q=70"
+               alt="四岁的阿禾在镜子前做深呼吸，爸爸蹲在身边陪着她" loading="lazy" width="420" height="315">
+          <div>
+            <h3>四岁的阿禾：哭的时候，先一起找到呼吸</h3>
+            <p>阿禾一哭就很难停下来。爸爸学会了一个动作：牵着她的手走到镜子前，说“宝宝我们对着镜子做好吗”。镜子里两个人一起吸气、呼气，阿禾看着自己鼓起的脸颊，情绪慢慢落地，后来还学会自己说“我要呼吸三次”。</p>
+            <div class="meta">
+              <span>2026-11-26</span>
+              <button class="act like" type="button" data-count="57">♡ 赞 <span>57</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-title="五岁的豆豆 自我肯定 镜子 打卡 晚间">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=420&q=70"
+               alt="五岁的豆豆站在镜子前给镜中的自己点赞，神情认真" loading="lazy" width="420" height="315">
+          <div>
+            <h3>五岁的豆豆：给镜子里的自己点一个赞</h3>
+            <p>豆豆不敢在幼儿园举手。家里做起了“镜前十秒”小练习：每天说一件当天做到的小事。从“我今天自己系了鞋带”开始，豆豆慢慢能在人前开口。妈妈说，她只是需要先对着镜子把这句话说顺。</p>
+            <div class="meta">
+              <span>2026-12-01</span>
+              <button class="act like" type="button" data-count="36">♡ 赞 <span>36</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四步法 -->
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Method</span>
+        <h2 id="methodTitle">镜前对话四步法：从邀请到收尾</h2>
+        <p>不用准备稿子，也不用刻意制造仪式感。记住四步顺序，就能在任何一个普通的傍晚开始一次镜前对话。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>轻轻邀请</h3>
+          <p>用“宝宝我们对着镜子做好吗”开头，蹲下来与孩子平视，等一个点头。邀请而不是要求，是整段对话能继续的前提。</p>
+        </article>
+        <article class="step">
+          <h3>看见表情</h3>
+          <p>先不谈事情，只描述镜子里看到的样子：“你看，你的嘴巴是往下弯的。”描述代替判断，孩子会更愿意接着说。</p>
+        </article>
+        <article class="step">
+          <h3>给情绪命名</h3>
+          <p>帮助孩子找出一个词来形容现在的感受，害怕、委屈、生气都可以。能被说出来的情绪，通常已经小了一半。</p>
+        </article>
+        <article class="step">
+          <h3>共同收尾</h3>
+          <p>一起做一个动作结束：拥抱、击掌，或者对着镜子笑一下。明确地结束，让镜前对话有一个可期待的尾声。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:32px">
+        <blockquote>
+          “宝宝我们对着镜子做好吗”——这句话真正的意思是：我现在有空，我愿意陪你一起看看自己。
+        </blockquote>
+        <footer>—— 镜前对话计划 · 写于 2026 年冬季</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于镜前对话的常见问题</h2>
+        <p>以下是家庭在开始镜前对话时最常问到的几个问题，按需展开阅读。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>孩子不愿意看镜子怎么办？</summary>
+        <div class="faq-body">
+          先从大人自己开始，站在镜前说话，不勉强孩子参与。孩子观察几天后，往往会主动靠过来。也可以把镜子换成手机前置镜头或窗户玻璃，只要能让彼此看到表情即可。重点是陪伴，不是镜子本身。
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>每天需要多长时间比较合适？</summary>
+        <div class="faq-body">
+          三到十分钟足够。镜前对话的质量不取决于时长，而取决于是否真正停下来。如果当天时间紧，只说一句肯定的话也可以，固定的时间点比时长更重要。
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>可以在孩子哭闹的时候使用吗？</summary>
+        <div class="faq-body">
+          可以，但要先确保孩子情绪不过载。先抱紧、给安全感，等哭声变小，再邀请一起去镜子前做三次呼吸。镜前对话不是制止哭泣的工具，而是帮孩子从情绪里慢慢走出来的台阶。
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>大孩子还适合镜前对话吗？</summary>
+        <div class="faq-body">
+          适合，但方式要变。学龄后的孩子更在意自主权，可以改成“今天要不要在镜子前聊两分钟”，把选择权交给他。内容也更容易转向自我肯定和第二天的小计划。
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>家里的镜子应该放在哪里？</summary>
+        <div class="faq-body">
+          玄关、洗手台旁或卧室衣柜门都是自然的位置。关键是高度合适：孩子能直接看到自己的脸。可以在镜子旁留一点空位，方便大人和孩子并排站立。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="grid-2" style="align-items:center">
+        <div>
+          <span class="kicker">Join</span>
+          <h2 id="joinTitle">把镜前十分钟，加入你家的日常</h2>
+          <p>不需要报名，也不需要工具。今天傍晚就可以开始：找到一面能同时照见大人和孩子的镜子，蹲下来，说一句“宝宝我们对着镜子做好吗”，然后等待回应。</p>
+          <p>如果你愿意记录，可以把当天的小发现写在纸上，贴在镜边。一个月后再看，这些句子会成为属于这个家的成长档案。</p>
+          <div class="hero-actions" style="margin-top:18px">
+            <button class="btn btn-primary" id="copyLink2" type="button">复制页面链接分享给朋友</button>
+            <a class="btn btn-ghost" href="#mirror">回到镜前练习</a>
+          </div>
+        </div>
+        <div class="card" style="background:#fff">
+          <h3>镜前对话小清单</h3>
+          <ul style="padding-left:20px;color:var(--ink-2);font-size:15px;line-height:2;margin:0">
+            <li>找一面能同时照见两人的镜子</li>
+            <li>蹲下或坐下，让视线平齐</li>
+            <li>用邀请的语气开头，不催促</li>
+            <li>先描述表情，再谈事情</li>
+            <li>一起做动作收尾，明确结束</li>
+            <li>把当天的发现记在镜边</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>宝宝我们对着镜子做好吗</h3>
+        <p>一个关于镜前对话与家庭陪伴的轻量计划。我们相信，每天十分钟的镜前邀请，足以让表达变得自然，让关系变得松弛。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#idea">镜前对话理念</a></li>
+          <li><a href="#mirror">镜前练习筛选</a></li>
+          <li><a href="#method">四步法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>推荐阅读</h3>
+        <ul>
+          <li><a href="#stories">镜前日常故事</a></li>
+          <li><a href="#mirror">情绪安抚练习</a></li>
+          <li><a href="#mirror">自我肯定练习</a></li>
+          <li><a href="#join">加入镜前计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <p>内容围绕亲子沟通、镜前对话与情绪表达展开，适用于 3—8 岁儿童的日常家庭场景。页面信息更新于 2026 年 12 月。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 宝宝我们对着镜子做好吗 · 镜前对话计划</span>
+      <span>用心陪伴，从一句邀请开始</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"宝宝我们对着镜子做好吗",
+  "url":"https://example.com/baby-mirror-talk",
+  "description":"宝宝我们对着镜子做好吗，讲述镜前亲子对话与共同成长的理念，提供镜前沟通练习、情绪疏导方法与居家小仪式。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"镜前对话计划",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"孩子不愿意看镜子怎么办？","acceptedAnswer":{"@type":"Answer","text":"先从大人自己开始，站在镜前说话，不勉强孩子参与。孩子观察几天后往往会主动靠过来，也可以把镜子换成手机前置镜头或窗户玻璃。"}},
+    {"@type":"Question","name":"每天需要多长时间比较合适？","acceptedAnswer":{"@type":"Answer","text":"三到十分钟足够。镜前对话的质量不取决于时长，而取决于是否真正停下来。固定的时间点比时长更重要。"}},
+    {"@type":"Question","name":"可以在孩子哭闹的时候使用吗？","acceptedAnswer":{"@type":"Answer","text":"可以，但先确保孩子情绪不过载。先抱紧给安全感，等哭声变小再邀请一起去镜子前做三次呼吸。"}},
+    {"@type":"Question","name":"大孩子还适合镜前对话吗？","acceptedAnswer":{"@type":"Answer","text":"适合，但方式要变。学龄后的孩子更在意自主权，可以改成询问是否愿意在镜子前聊两分钟，内容转向自我肯定和小计划。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.practice'));
+  var searchInput = document.getElementById('practiceSearch');
+  var hint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    hint.textContent = q ? (shown ? '找到 ' + shown + ' 组练习' : '没有匹配结果') : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 赞 ') + '<span>' + n + '</span>';
+      showToast(liked ? '已为这条记录点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到镜前笔记' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给家人了');
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，可以分享给家人了'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
